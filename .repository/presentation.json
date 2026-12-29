@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Convert raster image directories to WebP with JSON path mappings and SHA-256 caching.",
+  "icon": "icon.png"
+}
